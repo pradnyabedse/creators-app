@@ -1,0 +1,93 @@
+.otp-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f7;
+  padding: 20px;
+}
+
+.otp-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px 32px;
+  background: #ffffff;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.otp-icon {
+  font-size: 38px;
+  margin-bottom: 16px;
+}
+
+.otp-card h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.otp-card p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.otp-card strong {
+  color: #333;
+}
+
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0 15px;
+}
+
+.otp-inputs input {
+  width: 45px;
+  height: 50px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 20px;
+  outline: none;
+}
+
+.otp-inputs input:focus {
+  border-color: #8054d9;
+}
+
+.otp-error {
+  color: #e53935 !important;
+  margin-bottom: 12px;
+}
+
+.otp-verify-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #8054d9;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.otp-resend {
+  margin-top: 22px;
+}
+
+.otp-resend button,
+.otp-back-btn {
+  border: none;
+  background: none;
+  color: #8054d9;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.otp-back-btn {
+  margin-top: 15px;
+}

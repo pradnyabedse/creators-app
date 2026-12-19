@@ -1,0 +1,395 @@
+
+.upcoming-calls-section {
+  margin-top: 30px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 14px;
+}
+
+.upcoming-calls-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.upcoming-calls-header h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #242424;
+}
+
+.upcoming-calls-header p {
+  margin: 0;
+  color: #858585;
+  font-size: 13px;
+}
+
+.upcoming-count {
+  background: #f2edff;
+  color: #7445d6;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.upcoming-calls-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.upcoming-call-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.upcoming-call-card:hover {
+  border-color: #cbb8ff;
+  background: #fdfcff;
+}
+
+.call-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 170px;
+}
+
+.call-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #eee7ff;
+  color: #7445d6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.call-user h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+  color: #292929;
+}
+
+.call-user span {
+  font-size: 12px;
+  color: #888888;
+}
+
+.call-date-time {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+}
+
+.call-date-time div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #777777;
+  font-size: 12px;
+}
+
+.call-date-time svg {
+  color: #7445d6;
+}
+
+.call-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.call-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  background: #f3f3f3;
+  color: #777777;
+}
+
+.call-status.upcoming {
+  background: #fff5df;
+  color: #b77913;
+}
+
+.call-status.starting {
+  background: #e9f8ee;
+  color: #21864a;
+}
+
+.call-status.started {
+  background: #e9f0ff;
+  color: #315db7;
+}
+
+.join-call-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 14px;
+  background: #7445d6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.join-call-btn:hover {
+  background: #6035bd;
+}
+
+.call-menu-wrapper {
+  position: relative;
+}
+
+.call-more-btn {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #eeeeee;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555555;
+}
+
+.call-more-menu {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  width: 160px;
+  padding: 6px;
+  background: white;
+  border: 1px solid #eeeeee;
+  border-radius: 9px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.call-more-menu button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: white;
+  color: #444444;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.call-more-menu button:hover {
+  background: #f7f4ff;
+}
+
+.call-notification {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 18px;
+  background: #242424;
+  color: white;
+  border-radius: 9px;
+  font-size: 13px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.call-notification button {
+  display: flex;
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .upcoming-call-card {
+    flex-wrap: wrap;
+  }
+
+  .call-date-time {
+    min-width: 150px;
+  }
+
+  .call-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 550px) {
+  .upcoming-calls-section {
+    padding: 15px;
+  }
+
+  .upcoming-calls-header {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .upcoming-call-card {
+    align-items: flex-start;
+  }
+
+  .call-user {
+    width: 100%;
+  }
+
+  .call-date-time {
+    width: 100%;
+  }
+
+  .call-actions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+.upcoming-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cancel-all-calls-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid #eddddd;
+  border-radius: 8px;
+  background: white;
+  color: #d34b4b;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cancel-call-modal {
+  text-align: center;
+}
+
+.cancel-call-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #fff1ed;
+  color: #df5b48;
+  font-size: 25px;
+}
+
+.cancel-call-modal h2 {
+  margin-bottom: 12px;
+}
+
+.cancel-call-modal > p {
+  color: #858592;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.cancel-call-modal .booking-detail-actions {
+  margin-top: 25px;
+}
+
+.stay-btn {
+  padding: 12px 18px;
+  border: 1px solid #e6e5ec;
+  border-radius: 8px;
+  background: white;
+  color: #555;
+  cursor: pointer;
+}
+
+.no-upcoming-calls {
+  padding: 45px 20px;
+  text-align: center;
+  color: #858592;
+}
+
+.no-upcoming-calls > svg {
+  font-size: 32px;
+  color: #7047eb;
+}
+
+.no-upcoming-calls h3 {
+  margin: 12px 0 6px;
+  color: #292936;
+}
+
+.no-upcoming-calls p {
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .upcoming-header-actions {
+    align-items: flex-end;
+    flex-direction: column;
+  }
+}
+
+/* UPCOMING CALL TIMING STATES */
+
+.call-status.completed {
+  background: #e9f8ef;
+  color: #21864a;
+}
+
+.call-status.started {
+  background: #e9f0ff;
+  color: #315db7;
+}
+
+.join-call-btn:disabled {
+  background: #e8e6ed;
+  color: #858592;
+  cursor: not-allowed;
+}
+
+.call-timing-message {
+  margin-top: 6px;
+  color: #858592;
+  font-size: 11px;
+}
+
+.call-completed-message {
+  color: #21864a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 550px) {
+  .upcoming-header-actions {
+    align-items: flex-start;
+  }
+}
