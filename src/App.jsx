@@ -16,6 +16,7 @@ import CheckInbox from "./Pages/CheckInbox";
 
 import Profile from "./Pages/Profile";
 import Settings from "./Pages/Settings";
+import WebsitePreview from "./Pages/WebsitePreview";
 function App() {
   return (
     <BrowserRouter>
@@ -30,6 +31,10 @@ function App() {
         <Route path="/reset-password" element={<ResetPassword />} />
         <Route path="/verify-otp" element={<OtpVerification />} />
         <Route path="/check-inbox" element={<CheckInbox />} />
+        <Route
+  path="/website-preview"
+  element={<WebsitePreview />}
+/>
         {/* Dashboard */}
         <Route path="/dashboard" element={<DashboardLayout />}>
           <Route index element={<Navigate to="bookings" replace />} />

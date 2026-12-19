@@ -35,7 +35,7 @@ const Header = ({ title }) => {
             className="header-profile"
             onClick={() => setShowDropdown(!showDropdown)}
           >
-            <div className="profile-avatar">P</div>
+            <p className="profile-avatar">P</p>
 
             <div className="profile-info">
               <span className="profile-name">Pradnya</span>

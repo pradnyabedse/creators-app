@@ -171,7 +171,7 @@ const ProfileCompletion = () => {
 
     setError("");
 
-    navigate("/dashboard/bookings", {
+    navigate("/website-preview", {
       state: {
         email: location.state?.email || "",
         mobile: location.state?.mobile || "",

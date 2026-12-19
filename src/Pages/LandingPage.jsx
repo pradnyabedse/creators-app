@@ -10,13 +10,23 @@ const LandingPage = () => {
     <div className="landing-page">
       <header className="landing-header">
         <div className="landing-logo">Creators.app</div>
-
-        <button
+        <div>
+           <button
           className="landing-login-btn"
           onClick={() => navigate("/login")}
         >
           Sign In
         </button>
+
+            <button
+          className="landing-secondary-login-btn"
+          onClick={() => navigate("/login")}
+        >
+         Join as a Creator
+        </button>
+        </div>
+       
+         
       </header>
 
       <main className="landing-main">
